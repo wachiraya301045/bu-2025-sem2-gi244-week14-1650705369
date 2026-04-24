@@ -31,7 +31,7 @@ public class ColorPicker : MonoBehaviour
 
                 newButton.interactable = false;
 
-                MainManager.GetInstance().TeamColor = SelectedColor;
+                //MainManager.GetInstance().TeamColor = SelectedColor;
                 
                 onColorChanged.Invoke(SelectedColor);
             });
